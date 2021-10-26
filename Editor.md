@@ -1,5 +1,3 @@
-# Editor Help
-
 Editor is organized with a fullscreen dashboard where you create your component.
 
 <img src="https://res.cloudinary.com/moodgiver/image/upload/v1634981567/whoobe-one-editor-empty_bl4q9b.jpg" width="60%"/>
